@@ -1,0 +1,6 @@
+{
+  "name": "NaskahSuara — Studio TTS Naskah Cerita",
+  "description": "Studio Text-to-Speech berbasis Gemini TTS untuk menghasilkan narasi audio dramatis, pemutar subtitle tersinkronisasi, dan ekspor WAV gabungan sesuai naskah JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

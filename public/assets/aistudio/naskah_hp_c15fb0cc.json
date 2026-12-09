@@ -1,0 +1,54 @@
+{
+  "judul": "Foto dari Galeri Pukul 03.00",
+  "suara": "id-ID-ArdiNeural",
+  "rate": "-6%",
+  "pitch": "-4Hz",
+  "subtitle": true,
+  "segmen": [
+    {
+      "id": "s1",
+      "teks": "Jam menunjukkan pukul tiga pagi, tapi Raka masih menatap layar ponselnya di kamar yang gelap gulita.",
+      "jeda": 0.6
+    },
+    {
+      "id": "s2",
+      "teks": "Tiba-tiba, ponsel di tangannya bergetar. Satu notifikasi masuk dari nomor tidak dikenal, berisi sebuah foto.",
+      "jeda": 0.7
+    },
+    {
+      "id": "s3",
+      "teks": "Saat Raka membukanya, darahnya terasa membeku. Foto itu diambil sepuluh detik lalu, tepat dari sudut lemari kamarnya.",
+      "jeda": 0.8
+    },
+    {
+      "id": "s4",
+      "teks": "Di dalam foto itu, Raka terlihat sedang berbaring, menatap layar ponselnya sendiri.",
+      "jeda": 0.7
+    },
+    {
+      "id": "s5",
+      "teks": "Belum sempat ia bergerak, notifikasi kedua muncul. Kali ini, fotonya diambil dari kolong tempat tidur.",
+      "jeda": 0.8
+    },
+    {
+      "id": "s6",
+      "teks": "Raka langsung menyorotkan senter ponsel ke bawah ranjang. Kosong. Hanya ada debu dan bayangan gelap.",
+      "jeda": 0.9
+    },
+    {
+      "id": "s7",
+      "teks": "Namun saat ia mengangkat ponselnya kembali, aplikasi kamera depan terbuka sendiri. Di layar yang redup, berdiri sosok pucat berambut panjang tepat di belakang bahunya.",
+      "jeda": 0.9
+    },
+    {
+      "id": "s8",
+      "teks": "Sosok itu tersenyum, lalu berbisik dari dalam speaker ponsel. Jangan menoleh ke belakang.",
+      "jeda": 1.0
+    },
+    {
+      "id": "s9",
+      "teks": "Layar ponsel mendadak retak dari dalam, dan tangan dingin itu langsung mencengkeram wajahnya!",
+      "jeda": 1.2
+    }
+  ]
+}
